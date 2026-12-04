@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0.0",
-  "siteUrl": "https://linesc.github.io",
-  "did": "did:web:linesc.github.io",
-  "updatedAt": "2026-12-04T13:55:30.087Z",
+  "siteUrl": "https://linesc.github.io/principle-developer",
+  "did": "did:web:linesc.github.io:principle-developer",
+  "updatedAt": "2026-12-04T13:56:42.190Z",
   "endpoints": {
     "did": "/.well-known/did.json",
     "profile": "/api/profile.json",
@@ -19,25 +19,25 @@
   },
   "documents": {
     "did": {
-      "sha256": "9f7f48f5c41765c9d5689139cfa1dc002134d9d719195e9462e5e04d7266b3a6"
+      "sha256": "33ac7885f49a939be30e9bb50fd0782f3dd6b0b88f373dbc20f6629fac62a4cb"
     },
     "profile": {
-      "sha256": "157e76b6f5e5348fea8c8143938f1fcc42e8a48693ac1e9599cde60e07dfe816"
+      "sha256": "4ad82d71e9aea42b8a7c30f7bd428e612844739a1fc13755578a5f7ea433d756"
     },
     "albums": {
-      "sha256": "0652bf9184db6c82d6394b1aaac1ba0fd064b41fcecbd8562547c5fbb60ef66f"
+      "sha256": "71a06fd8165ab796e93adb42683d64c25a6a77963d5c5a05fcfd2b0caed78e7d"
     },
     "items": {
-      "sha256": "e61f3fd3f4fdc13e17d24216201a774d28b568225ff2a81e3e341129a1d8c37a"
+      "sha256": "6c2039c96cfb3581ef93a5c5e8fd4cb1a3fb7535c25a5b551194825fe1d7eafd"
     },
     "connections": {
-      "sha256": "6c3b1ec5b6f16913af6e0d62f99e6536ae22c897f658786e6d7f3abf9b493569"
+      "sha256": "2f134dac32670a94e3a19687da2aec5952230d484dfe8d24b4829e2cc1c89537"
     }
   },
   "proof": {
     "type": "Ed25519Signature2020",
-    "created": "2026-12-04T13:55:30.087Z",
-    "verificationMethod": "did:web:linesc.github.io#key-1",
-    "signatureValue": "Gt1LsGJ3ueocKopkrPd_NnvaldHAgJpMBWtAkbSTB81iAHWIHRCMSwGs1sxyqvN6e-NiNP0QMN7q8zW7LZwpCg"
+    "created": "2026-12-04T13:56:42.190Z",
+    "verificationMethod": "did:web:linesc.github.io:principle-developer#key-1",
+    "signatureValue": "6q6-mDpvPIXdeFIdx3n4jQH0sZkdeSn49XFJ5ok6HLUSivd65UqbZgnfthTZ07gEj-tML-BKXNVtAPZN7dOVDw"
   }
 }

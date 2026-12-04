@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
-  "did": "did:web:linesc.github.io",
-  "siteUrl": "https://linesc.github.io",
+  "did": "did:web:linesc.github.io:principle-developer",
+  "siteUrl": "https://linesc.github.io/principle-developer",
   "handle": "linesc.github.io",
   "displayName": "Principle Developer",
   "tagline": "",
@@ -22,11 +22,11 @@
   ],
   "theme": "cyber-terminal",
   "atprotoHandle": "",
-  "updatedAt": "2026-12-04T13:55:30.087Z",
+  "updatedAt": "2026-12-04T13:56:42.190Z",
   "proof": {
     "type": "Ed25519Signature2020",
-    "created": "2026-12-04T13:55:30.087Z",
-    "verificationMethod": "did:web:linesc.github.io#key-1",
-    "signatureValue": "n5ARUdxR1qmibCqiB4nSIGmYasRq-_whrd4ynDUFskUal2Vlt4nO4QiUk94B19ZHSiWSq6R0YWaEOkYEnu9uBA"
+    "created": "2026-12-04T13:56:42.190Z",
+    "verificationMethod": "did:web:linesc.github.io:principle-developer#key-1",
+    "signatureValue": "MNsenGIcAyevz12YRB9GRijCtdycDM-TVuJecAvKhbJTRmwIDnqqXWVPKNoKyttD8L9bE60XN5dEUzHf-V4cCw"
   }
 }

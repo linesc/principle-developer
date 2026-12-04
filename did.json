@@ -3,16 +3,16 @@
     "https://www.w3.org/ns/did/v1",
     "https://w3id.org/security/suites/ed25519-2020/v1"
   ],
-  "id": "did:web:linesc.github.io",
+  "id": "did:web:linesc.github.io:principle-developer",
   "alsoKnownAs": [
     "at://linesc.github.io",
-    "https://linesc.github.io"
+    "https://linesc.github.io/principle-developer"
   ],
   "verificationMethod": [
     {
-      "id": "did:web:linesc.github.io#key-1",
+      "id": "did:web:linesc.github.io:principle-developer#key-1",
       "type": "Ed25519VerificationKey2020",
-      "controller": "did:web:linesc.github.io",
+      "controller": "did:web:linesc.github.io:principle-developer",
       "publicKeyPem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEACuAC8Y3dUlejet+0DlzrA0JIo+gazPHd83h7w/yo9DU=\n-----END PUBLIC KEY-----\n"
     }
   ],
@@ -20,7 +20,7 @@
     {
       "id": "#webring",
       "type": "WebringProfileService",
-      "serviceEndpoint": "https://linesc.github.io/api/manifest.json"
+      "serviceEndpoint": "https://linesc.github.io/principle-developer/api/manifest.json"
     },
     {
       "id": "#atproto_pds",

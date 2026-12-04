@@ -1,13 +1,13 @@
 {
   "schemaVersion": "1.0.0",
-  "siteUrl": "https://linesc.github.io",
-  "did": "did:web:linesc.github.io",
-  "updatedAt": "2026-12-04T13:55:30.087Z",
+  "siteUrl": "https://linesc.github.io/principle-developer",
+  "did": "did:web:linesc.github.io:principle-developer",
+  "updatedAt": "2026-12-04T13:56:42.190Z",
   "items": [],
   "proof": {
     "type": "Ed25519Signature2020",
-    "created": "2026-12-04T13:55:30.087Z",
-    "verificationMethod": "did:web:linesc.github.io#key-1",
-    "signatureValue": "iryfjIycza3zvtqGEC0Urccxd9ifZKVMd6nOZ3PqWFWgeS--N_y4OVcXmU9Bjalk6MxOSRd9IAMvyRHtqWYdBQ"
+    "created": "2026-12-04T13:56:42.190Z",
+    "verificationMethod": "did:web:linesc.github.io:principle-developer#key-1",
+    "signatureValue": "joPNzGOo7N7DKgi-OnHCC6MO0yqv2NY0aNbsEGQ0tLFiiNaBE9uRoqQCkjZRY2okUHGvKgZ2YVhYsyvzFQLFAA"
   }
 }
