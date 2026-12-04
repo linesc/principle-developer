@@ -2,7 +2,7 @@
   "schemaVersion": "1.0.0",
   "siteUrl": "https://linesc.github.io/principle-developer",
   "did": "did:web:linesc.github.io:principle-developer",
-  "updatedAt": "2026-12-04T13:56:42.190Z",
+  "updatedAt": "2026-12-04T15:21:39.389Z",
   "endpoints": {
     "did": "/.well-known/did.json",
     "profile": "/api/profile.json",
@@ -22,7 +22,7 @@
       "sha256": "33ac7885f49a939be30e9bb50fd0782f3dd6b0b88f373dbc20f6629fac62a4cb"
     },
     "profile": {
-      "sha256": "4ad82d71e9aea42b8a7c30f7bd428e612844739a1fc13755578a5f7ea433d756"
+      "sha256": "36d20e5dfa179f36ada90d6c03eade10eeccfc484cb6746762fa062e95891451"
     },
     "albums": {
       "sha256": "71a06fd8165ab796e93adb42683d64c25a6a77963d5c5a05fcfd2b0caed78e7d"
@@ -36,8 +36,8 @@
   },
   "proof": {
     "type": "Ed25519Signature2020",
-    "created": "2026-12-04T13:56:42.190Z",
+    "created": "2026-12-04T15:21:39.389Z",
     "verificationMethod": "did:web:linesc.github.io:principle-developer#key-1",
-    "signatureValue": "6q6-mDpvPIXdeFIdx3n4jQH0sZkdeSn49XFJ5ok6HLUSivd65UqbZgnfthTZ07gEj-tML-BKXNVtAPZN7dOVDw"
+    "signatureValue": "P4PGsg2lPZzZ2dHtpblcp62qCqm173nS7DcGnFKbqcZnrIpvZ-7_h--1zvcnMPejhfQ_oUSfT5H73Wtm-97eAg"
   }
 }
