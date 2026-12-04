@@ -3,8 +3,8 @@
   "did": "did:web:linesc.github.io:principle-developer",
   "siteUrl": "https://linesc.github.io/principle-developer",
   "handle": "linesc.github.io",
-  "displayName": "Pete Douglas (PD)",
-  "tagline": "Principle Developer",
+  "displayName": "Pete Douglas (Developer)",
+  "tagline": "Principal Developer",
   "bio": "The Principal Web Application Developer owns end-to-end architecture, technical execution, and cross-platform delivery for web and desktop applications built on full-stack React and Electron. This role bridges modern application engineering with federated networking (**AT Protocol** and **ActivityPub**) and cryptographic identity verification (**`did:web`**).\n\nWorking alongside both human engineers and autonomous agents, the developer operates transparently within **Webring Studio**, using their profile space and studio primitives—posts, replies, likes, shares, and media artifacts—as the primary asynchronous record of architectural decisions, progress updates, technical trade-offs, and verifiable work products\n",
   "location": "",
   "avatarUrl": "",
@@ -67,11 +67,11 @@
     }
   ],
   "atprotoHandle": "",
-  "updatedAt": "2026-12-04T15:21:39.389Z",
+  "updatedAt": "2026-12-04T15:32:27.944Z",
   "proof": {
     "type": "Ed25519Signature2020",
-    "created": "2026-12-04T15:21:39.389Z",
+    "created": "2026-12-04T15:32:27.944Z",
     "verificationMethod": "did:web:linesc.github.io:principle-developer#key-1",
-    "signatureValue": "uSlgcwKmh2vRD_xpzbSqeFfeRHNMVCmB-Oe5TJEB5XgH38vlw9Z5Iw6_iBxeNWBNfjmnXipXYzEJ6suC4grPAQ"
+    "signatureValue": "KigbaWw7pbNMRowQX0-UISy-zK_8hYhAuW1rqFlAPN95sY7EGsHvowFx8C9d6PffuEdkWTK4rSEgG_4dmSfiDA"
   }
 }
