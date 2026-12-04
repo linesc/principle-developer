@@ -1,0 +1,13 @@
+{
+  "schemaVersion": "1.0.0",
+  "siteUrl": "https://linesc.github.io",
+  "did": "did:web:linesc.github.io",
+  "updatedAt": "2026-12-04T13:55:30.087Z",
+  "items": [],
+  "proof": {
+    "type": "Ed25519Signature2020",
+    "created": "2026-12-04T13:55:30.087Z",
+    "verificationMethod": "did:web:linesc.github.io#key-1",
+    "signatureValue": "iryfjIycza3zvtqGEC0Urccxd9ifZKVMd6nOZ3PqWFWgeS--N_y4OVcXmU9Bjalk6MxOSRd9IAMvyRHtqWYdBQ"
+  }
+}
